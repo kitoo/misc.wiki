@@ -4,12 +4,12 @@
 * Python27　
 * graphviz-2.34　グラフ描写用ドライブ
 
-### ctags
+* ctags
     * パス　`C:\ctags58j2bin`
 
 
 ## GUI
-* Cygwin
+* Cygwin　binのパスをPATHに追加するとコマンドプロンプトでもLinuxコマンドプロンプトを使えるようになる
 * Terapad
 * mindmap
 * Xmind

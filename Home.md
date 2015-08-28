@@ -1,4 +1,4 @@
-Welcome to the misc wiki!
+It's my personal wiki.
 
 # contents
 * [[MyAtomSettings]]

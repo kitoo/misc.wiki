@@ -6,7 +6,8 @@
 
 * ctags
     * パス　`C:\ctags58j2bin`
-
+* chocolaty
+* corkscrew　上手く入らず。また今度
 
 ## GUI
 * Cygwin　binのパスをPATHに追加するとコマンドプロンプトでもLinuxコマンドプロンプトを使えるようになる
